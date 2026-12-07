@@ -1,6 +1,6 @@
 # agy-skills — Google Antigravity Core Skill Vault & Project Template
 
-Repository pusat berisi **12 core skills** tanpa tumpang tindih + starter context (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`) untuk Google Antigravity, siap dipakai baik di PC lokal maupun proyek remote GitHub.
+Repository pusat berisi **12 core skills** tanpa tumpang tindih + **safety guardrail hook** (`.agents/hooks.json`) + starter context (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`) untuk Google Antigravity, siap dipakai baik di PC lokal maupun proyek remote GitHub.
 
 ## Daftar 12 Core Skills (`.agents/skills/`)
 
