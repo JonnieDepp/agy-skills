@@ -1,0 +1,19 @@
+# Secrets & Local Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies & Build
+node_modules/
+dist/
+build/
+.next/
+.cache/
+*.log
