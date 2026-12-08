@@ -1,23 +1,29 @@
-# agy-skills — Google Antigravity Core Skill Vault & Project Template
+# agy-skills — Google Antigravity Core Skill Vault & Apple HIG Starter
 
-Repository pusat berisi **12 core skills** tanpa tumpang tindih + **safety guardrail hook** (`.agents/hooks.json`) + starter context (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`) untuk Google Antigravity, siap dipakai baik di PC lokal maupun proyek remote GitHub.
+Repository pusat berisi **7 core skills tanpa tumpang tindih** + **safety guardrail hook** (`.agents/hooks.json`) + starter context **Apple HIG & Amati–Tiru–Modifikasi** (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, `references/`) untuk Google Antigravity.
 
-## Daftar 12 Core Skills (`.agents/skills/`)
+## Daftar 7 Core Skills (`.agents/skills/`)
 
 | Kategori | Skill | Fungsi Utama |
 | :--- | :--- | :--- |
-| **Spec & Arsitektur** | `grill-with-docs` | Interogasi desain/requirement sebelum ngoding + catat ADR/glossary |
-| | `to-spec` | Sintesis diskusi jadi spec formal tanpa interview ulang |
-| | `improve-codebase-architecture` | Audit modul dangkal (*deletion test*) & panduan refactor |
-| **Clean Code & Hemat Token** | `ponytail` | Perubahan minimal, clean code, anti over-engineering |
-| | `caveman` | Mode output singkat hemat token saat dibutuhkan |
-| | `handoff` | Ringkas state kerja untuk lanjut di sesi/mesin lain |
-| **UI/UX Anti-Slop** | `impeccable` | Primary UI craft (`init`, `critique`, `audit`, `polish`, `harden`, `DESIGN.md`) |
+| **UI/UX & Apple HIG Craft** | `impeccable` | Primary UI craft (`shape`, `init`, `critique`, `audit`, `polish`, `harden`, `DESIGN.md`) |
+| **Clean Code** | `ponytail` | Perubahan minimal, clean code, YAGNI, anti over-engineering |
 | **QA, Debug & Security** | `tdd` | Siklus Red-Green-Refactor & desain tes berkualitas |
 | | `systematic-debugging` | Investigasi akar masalah ketat sebelum patch |
-| | `verification-before-completion` | Wajib bukti output build/test sebelum klaim selesai |
-| | `code-review` | Review 2-sumbu (*Standards* vs *Spec*) paralel |
 | | `security-and-hardening` | Guardrail OWASP, auth, validasi input, & proteksi secret |
+| | `code-review` | Review 2-sumbu (*Standards* vs *Spec*) paralel |
+| | `verification-before-completion` | Wajib bukti output build/test/browser sebelum klaim selesai |
+
+> Untuk interview requirement & perencanaan fitur baru di Antigravity, gunakan slash command bawaan **`/grill-me`** atau **`/plan`**, lalu simpan hasilnya ke `PRODUCT.md`.
+
+---
+
+## Alur Kerja Standar (Amati–Tiru–Modifikasi)
+
+1. Taruh screenshot/referensi UX & product description di `references/`.
+2. Kunci fitur, flow, dan non-goals di `PRODUCT.md` (pakai `/grill-me` kalau masih ada yang ambigu).
+3. Sesuaikan palet accent & token di `DESIGN.md` (default sudah memakai standar **Apple HIG**: *Clarity, Deference, Depth*).
+4. Mulai bangun fitur per modul—`AGENTS.md` akan memaksa agen membaca `PRODUCT.md`, `DESIGN.md`, dan `references/` terlebih dahulu, lalu memverifikasi hasil live via `chrome-devtools-plugin`.
 
 ---
 
@@ -25,7 +31,7 @@ Repository pusat berisi **12 core skills** tanpa tumpang tindih + **safety guard
 
 ### 1. Mulai Proyek Baru (Paling Cepat — Lokal & Remote)
 Klik tombol **"Use this template"** di GitHub repository ini saat membuat repo baru.
-Semua proyek baru otomatis membawa `.agents/skills/`, `AGENTS.md`, `PRODUCT.md`, dan `DESIGN.md` — begitu dibuka di Antigravity (lokal atau remote), seluruh skill & routing rule langsung aktif.
+Semua proyek baru otomatis membawa `.agents/skills/`, `AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, dan `references/`.
 
 ### 2. Pasang ke Repo Existing atau PC Baru (1 Perintah)
 ```powershell
