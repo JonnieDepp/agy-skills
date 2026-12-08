@@ -1,35 +1,85 @@
+---
+name: apple-hig-starter
+description: Simple, clean, restrained interface inspired by Apple Human Interface Guidelines (Clarity, Deference, Depth).
+colors:
+  accent: "#007AFF"
+  accent-hover: "#0062CC"
+  surface-canvas: "#FFFFFF"
+  surface-secondary: "#F5F5F7"
+  surface-elevated: "#FBFBFD"
+  text-primary: "#1D1D1F"
+  text-secondary: "#6E6E73"
+  border-hairline: "rgba(0, 0, 0, 0.08)"
+  success: "#34C759"
+  warning: "#FF9F0A"
+  error: "#FF3B30"
+typography:
+  heading:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: "-0.02em"
+  body:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', system-ui, sans-serif"
+    fontSize: "0.9375rem"
+    fontWeight: 400
+    lineHeight: 1.5
+    letterSpacing: "0em"
+rounded:
+  sm: "8px"
+  md: "12px"
+  lg: "16px"
+spacing:
+  xs: "4px"
+  sm: "8px"
+  md: "16px"
+  lg: "24px"
+  xl: "32px"
+components:
+  button-primary:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.surface-canvas}"
+    rounded: "{rounded.sm}"
+    padding: "10px 16px"
+  button-primary-hover:
+    backgroundColor: "{colors.accent-hover}"
+---
+
 # DESIGN.md — Apple HIG Inspired System
 
-## 1. Filosofi Desain (Apple HIG Core)
-- **Clarity (Kejelasan):** Konten adalah bintang utama. Teks terbaca jelas di semua ukuran, ikon presisi dengan satu gaya konsisten, dan setiap kontrol menamai aksinya secara langsung (tanpa jargon).
-- **Deference (Mengalah pada Konten):** Chrome UI (sidebar, toolbar, border, background) harus tenang dan netral. Hindari dekorasi yang bersaing dengan data atau tugas utama pengguna.
-- **Depth (Hierarki & Kedalaman Halus):** Bedakan lapisan lewat perubahan permukaan netral bertingkat, hairline border halus, dan material transparan seperlunya—bukan shadow tebal atau kotak-kotak bertumpuk.
+## Overview
+- **Prinsip Inti (Apple HIG):**
+  - **Clarity:** Konten dan aksi utama langsung terbaca; setiap tombol menamai aksinya secara spesifik.
+  - **Deference:** Chrome UI (sidebar, toolbar, background) tetap netral dan tenang agar data/tugas pengguna menjadi fokus utama.
+  - **Depth:** Gunakan lapisan permukaan netral bertingkat dan border hairline halus untuk memisahkan hierarki, bukan kotak-kotak berat.
 
-## 2. Arah Visual & Anti-Patterns
-- **Tone:** Simple, clean, tenang, presisi tinggi, terasa instan saat dipakai (*Restrained / Operate*).
-- **Dilarang Keras (Anti-Slop):**
-  - Gradient warna-warni generik AI, glow/neon halo, atau teks gradient.
-  - Kartu di dalam kartu (*nested cards*) atau dashboard penuh widget dekoratif tanpa fungsi.
-  - Eyebrow/kicker di atas heading utama atau penomoran section dekoratif (`01`, `02`).
-  - Emoji sebagai pengganti ikon UI, animasi pamer yang memperlambat tugas, dan modal untuk tugas yang bisa dikerjakan inline.
+## Colors
+- Gunakan netral berlapis (`{colors.surface-canvas}` untuk area kerja utama, `{colors.surface-secondary}` untuk sidebar/panel).
+- Maksimal **1 warna accent** (`{colors.accent}`) khusus untuk aksi utama, item aktif, dan focus ring—bukan dekorasi.
+- Kontras teks minimal WCAG AA (`≥4.5:1` teks normal, `≥3:1` teks besar). Dark mode mengikuti pasangan netral gelap (`#000000` / `#1C1C1E` / `#2C2C2E`, border `rgba(255, 255, 255, 0.12)`).
 
-## 3. Design Tokens
-- **Surface & Netral (Layered Neutrals):**
-  - Light mode: Canvas `#FFFFFF` / `#F5F5F7`, Secondary/Sidebar `#F5F5F7` / `#FBFBFD`, Hairline Border `rgba(0, 0, 0, 0.08)`, Text Primary `#1D1D1F`, Text Secondary `#6E6E73`.
-  - Dark mode (jika didukung): Canvas `#000000` / `#1C1C1E`, Elevated `#2C2C2E`, Hairline Border `rgba(255, 255, 255, 0.12)`, Text Primary `#F5F5F7`, Text Secondary `#98989D`.
-- **Accent & Semantic (Maksimal 1 Accent Utama):**
-  - Primary Accent: `[#007AFF atau 1 warna brand produk]` — hanya dipakai untuk aksi utama, status aktif/terpilih, dan fokus ring.
-  - Semantic: Success `#34C759`, Warning `#FF9F0A`, Error `#FF3B30`.
-- **Tipografi:**
-  - Font Stack: `-apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif` (atau self-hosted sans presisi); angka tabular (`font-variant-numeric: tabular-nums`) wajib untuk tabel, harga, dan metrik.
-  - Skala ketat & jelas: Page Title `24–28px` (weight `600`, tracking `-0.02em`), Section `17–18px` (`600`), Body `14–15px` (`400`, line-height `1.5`), Caption/Meta `12–13px`. Lebar bacaan prosa `65–75ch`.
-- **Spacing, Radius & Elevation:**
-  - Grid `4px / 8px`: gap antar grup lega (`24–32px`), padding komponen rapat-presisi (`12–16px`), spasi di atas heading lebih besar daripada di bawahnya.
-  - Radius konsisten: Control/Input/Button `8–10px`, Container/Sheet `12–16px`, Pill hanya untuk tag/badge kecil.
-  - Pilih **border hairline** atau **soft elevation shadow** yang sangat tipis (`0 1px 3px rgba(0,0,0,0.06)`), jangan menumpuk keduanya secara berlebihan.
+## Typography
+- Gunakan satu keluarga sans-serif bersih di seluruh product UI; wajib `font-variant-numeric: tabular-nums` untuk angka di tabel, harga, dan metrik.
+- Skala ketat dan jelas (`24–28px` Page Title, `17–18px` Section, `14–15px` Body, `12–13px` Caption); lebar bacaan prosa `65–75ch`.
 
-## 4. Interaksi, HIG Ergonomics & Aksesibilitas
-- **Touch & Click Targets:** Minimal `44×44px` di mobile/touch dan `36–40px` tinggi kontrol standar di desktop dengan area klik lega.
-- **4+1 States Wajib:** Setiap view, tombol, dan form wajib menangani **default/hover/focus, loading (skeleton), empty (informatif + CTA), error (jelas + cara pulih), dan success**.
-- **Motion Purposeful:** `150–250ms` `cubic-bezier(0.22, 1, 0.36, 1)` hanya untuk transisi state (hover, drawer, disclosure); zero entrance animation yang menghambat kerja.
-- **Aksesibilitas & Browser Polish:** Kontras minimal WCAG AA (`≥4.5:1` teks), navigasi keyboard lengkap (`Tab`, `Esc`, `Enter`), focus ring bertema accent, serta custom scrollbar/text-selection selaras palet.
+## Layout
+- Grid `4px / 8px` dengan napas lega (`24–32px` antar grup, `12–16px` padding internal). Beri spasi lebih besar di atas heading daripada di bawahnya.
+- Responsif secara struktural (collapse sidebar, stack kolom, tabel adaptif) tanpa merusak keterbacaan.
+
+## Elevation & Depth
+- Pilih **border hairline** (`{colors.border-hairline}`) atau **soft shadow tipis** (`0 1px 3px rgba(0, 0, 0, 0.06)`), jangan menumpuk keduanya sekaligus.
+- Hindari *nested cards* (kartu di dalam kartu) dan modal untuk tugas yang bisa diselesaikan secara inline.
+
+## Shapes
+- Radius seragam: `8px` untuk tombol/input/control, `12–16px` untuk panel/drawer/sheet, pill hanya untuk badge status kecil.
+
+## Components
+- **Hit Targets:** Minimal `44×44px` pada mobile/touch dan tinggi kontrol `36–40px` di desktop.
+- **States Wajib:** Setiap view dan kontrol harus menangani **default, hover, focus-visible, active, disabled, loading (skeleton), empty (informatif + CTA), error (masalah + pemulihan), dan success**.
+- **Motion Purposeful:** `150–250ms` `cubic-bezier(0.22, 1, 0.36, 1)` hanya untuk transisi state (hover, drawer, disclosure).
+- **Browser Surface Polish:** Selaraskan focus ring, text selection, dan scrollbar dengan palet tema.
+
+## Do's and Don'ts
+- **Do:** Gunakan ikon satu gaya konsisten dari library vector (mis. Lucide/SF Symbols style), empty state yang membimbing aksi pertama, dan shortcut keyboard standar (`Tab`, `Esc`, `Enter`).
+- **Don't:** Dilarang gradient warna-warni AI, glow/neon halo, teks gradient, eyebrow/kicker di atas heading, penomoran section dekoratif (`01`, `02`), atau emoji sebagai pengganti ikon UI.

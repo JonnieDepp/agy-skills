@@ -1,0 +1,31 @@
+# Template CI Gate — sesuaikan command dengan stack proyek (Node/pnpm, Python, Go, dll.)
+name: CI
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Aktifkan blok ini untuk proyek Node.js / pnpm (hapus komentar saat dipakai)
+      # - uses: pnpm/action-setup@v4
+      #   with:
+      #     version: 9
+      # - uses: actions/setup-node@v4
+      #   with:
+      #     node-version: 22
+      #     cache: pnpm
+      # - run: pnpm install --frozen-lockfile
+      # - run: pnpm lint
+      # - run: pnpm tsc --noEmit
+      # - run: pnpm test
+      # - run: pnpm build
+
+      - name: Placeholder check (replace with project checks above)
+        run: echo "Configure CI checks for this repository stack."
