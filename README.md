@@ -1,20 +1,26 @@
 # agy-skills — Google Antigravity Core Skill Vault & Apple HIG Starter
 
-Repository pusat berisi **7 core skills tanpa tumpang tindih** + **safety guardrail hook** (`.agents/hooks.json`) + starter context **Apple HIG & Amati–Tiru–Modifikasi** (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, `references/`) untuk Google Antigravity.
+Repository pusat berisi **13 core skills tanpa tumpang tindih** + **safety guardrail hook** (`.agents/hooks.json`) + starter context **Apple HIG & Amati–Tiru–Modifikasi** (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, `references/`) untuk Google Antigravity.
 
-## Daftar 7 Core Skills (`.agents/skills/`)
+## Daftar 13 Core Skills (`.agents/skills/`)
 
 | Kategori | Skill | Fungsi Utama |
 | :--- | :--- | :--- |
+| **Workflow & Arsitektur** | `poteto-mode` | Router playbook rigor tinggi, data-shape-first, & bukti runtime |
+| | `grill-me` | Wawancara *design tree* per ronde sebelum coding |
+| | `how` | Tracing arsitektur & alur kode (read-only) sebelum edit |
+| | `architect` | Sketsa *types*, *signatures*, & batas modul sebelum implementasi |
+| | `handoff` | Ringkas state sesi untuk pindah sesi bersih (`1 modul = 1 sesi`) |
 | **UI/UX & Apple HIG Craft** | `impeccable` | Primary UI craft (`shape`, `init`, `critique`, `audit`, `polish`, `harden`, `DESIGN.md`) |
 | **Clean Code** | `ponytail` | Perubahan minimal, clean code, YAGNI, anti over-engineering |
+| | `no-comments` | Hapus komentar narasi/banner/dead-code/JSDoc internal & flag workaround |
 | **QA, Debug & Security** | `tdd` | Siklus Red-Green-Refactor & desain tes berkualitas |
 | | `systematic-debugging` | Investigasi akar masalah ketat sebelum patch |
 | | `security-and-hardening` | Guardrail OWASP, auth, validasi input, & proteksi secret |
 | | `code-review` | Review 2-sumbu (*Standards* vs *Spec*) paralel |
 | | `verification-before-completion` | Wajib bukti output build/test/browser sebelum klaim selesai |
 
-> Untuk interview requirement & perencanaan fitur baru di Antigravity, gunakan slash command bawaan **`/grill-me`** atau **`/plan`**, lalu simpan hasilnya ke `PRODUCT.md`.
+> Untuk perencanaan besar sebelum eksekusi, gunakan `/plan` atau `grill-me`, lalu simpan hasilnya ke `PRODUCT.md`.
 
 ---
 
