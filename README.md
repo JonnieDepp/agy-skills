@@ -1,8 +1,8 @@
 # agy-skills — Google Antigravity Core Skill Vault & Apple HIG Starter
 
-Repository pusat berisi **13 core skills tanpa tumpang tindih** + **safety guardrail hook** (`.agents/hooks.json`) + starter context **Apple HIG & Amati–Tiru–Modifikasi** (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, `references/`) untuk Google Antigravity.
+Repository pusat berisi **14 core skills tanpa tumpang tindih** + **safety guardrail hook** (`.agents/hooks.json`) + starter context **Apple HIG & Amati–Tiru–Modifikasi** (`AGENTS.md`, `PRODUCT.md`, `DESIGN.md`, `references/`) untuk Google Antigravity.
 
-## Daftar 13 Core Skills (`.agents/skills/`)
+## Daftar 14 Core Skills (`.agents/skills/`)
 
 | Kategori | Skill | Fungsi Utama |
 | :--- | :--- | :--- |
@@ -11,6 +11,7 @@ Repository pusat berisi **13 core skills tanpa tumpang tindih** + **safety guard
 | | `how` | Tracing arsitektur & alur kode (read-only) sebelum edit |
 | | `architect` | Sketsa *types*, *signatures*, & batas modul sebelum implementasi |
 | | `handoff` | Ringkas state sesi untuk pindah sesi bersih (`1 modul = 1 sesi`) |
+| | `find-skills` | Cari & rekomendasikan skill baru dari ekosistem `skills.sh` |
 | **UI/UX & Apple HIG Craft** | `impeccable` | Primary UI craft (`shape`, `init`, `critique`, `audit`, `polish`, `harden`, `DESIGN.md`) |
 | **Clean Code** | `ponytail` | Perubahan minimal, clean code, YAGNI, anti over-engineering |
 | | `no-comments` | Hapus komentar narasi/banner/dead-code/JSDoc internal & flag workaround |
