@@ -6,7 +6,7 @@ Sebelum menulis kode fitur atau halaman baru, ikuti urutan ini:
 2. **Tiru (Struktur & Flow):** Replikasi arsitektur informasi, navigasi, kepadatan layar, dan kelengkapan user flow (happy path + edge case) dari referensi. Dilarang menyalin nama brand atau copy mentah.
 3. **Modifikasi & Craft:** Adaptasi ke domain `PRODUCT.md` dan kontrak visual Apple HIG di `DESIGN.md`. Sebelum klaim selesai, wajib verifikasi tampilan live di browser (desktop + mobile) serta pastikan build/typecheck/test lulus.
 
-## Skill Routing (13 Core Skills — Zero Overlap)
+## Skill Routing (14 Core Skills — Zero Overlap)
 Baca `SKILL.md` yang relevan di `.agents/skills/` sebelum eksekusi:
 - **Orkestrasi rigor tinggi / cepat:** `poteto-mode` (router playbook + bukti runtime).
 - **Requirement masih ambigu:** `grill-me` (wawancara *design tree* per ronde).
@@ -18,6 +18,7 @@ Baca `SKILL.md` yang relevan di `.agents/skills/` sebelum eksekusi:
 - **Auth / input user / DB / secret:** `security-and-hardening`.
 - **Sebelum klaim selesai / commit / PR:** `no-comments` → `code-review` → `verification-before-completion` (wajib bukti output nyata).
 - **Pindah sesi / lanjut modul baru:** `handoff` (ringkas state ke `%TEMP%` / `$TMPDIR`).
+- **Cari / pasang skill baru:** `find-skills` (search `skills.sh` via `npx skills find`, konfirmasi sebelum install).
 
 ## Tech Stack & Commands
 > Isi bagian ini saat memulai proyek baru.
